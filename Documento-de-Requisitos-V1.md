@@ -19,3 +19,16 @@
 2. IDE: VS Code (Front) / IntelliJ (Back)
 3. Gerênciamento de Dependências: npm (Front) / Maven (Back)
 4. Outras Ferramentas: Postman, Docker
+
+# Arquitetura
+Front e Back desacoplados, comunicando-se via APIs RESTful.
+
+# Modelagem de Dados
+- Diagrama Entidade-Relacionamento (Banco de Dados)
+- Diagrama UML (Classes)
+
+# Testes
+
+# Deploy e Hospedagem
+
+# Manutenção e Evolução
