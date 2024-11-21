@@ -24,8 +24,9 @@
 Front e Back desacoplados, comunicando-se via APIs RESTful.
 
 # Modelagem de Dados
-- Diagrama Entidade-Relacionamento (Banco de Dados)
-- Diagrama UML (Classes)
+- Diagrama de Modelo Conceitual ER
+- Diagrama de Modelo Lógico de Dados 
+- Diagrama UML 
 
 # Testes
 
