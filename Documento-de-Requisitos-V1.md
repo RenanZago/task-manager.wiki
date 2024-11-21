@@ -28,6 +28,8 @@ Front e Back desacoplados, comunicando-se via APIs RESTful.
 - Diagrama de Modelo Lógico de Dados 
 - Diagrama UML 
 
+# Design
+
 # Testes
 
 # Deploy e Hospedagem
