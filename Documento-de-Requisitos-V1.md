@@ -1,6 +1,7 @@
 # Requisitos Funcionais
 * Cadastro de usuários
 * Gerenciamento de Tarefas (Criar, Ler, Atualizar, Deletar)
+* Organização de Tarefas (Categorias, Etiquetas)
 
 # Requisitos Não Funcionais
 
